@@ -103,6 +103,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
 <nav class="tabs" aria-label="Sections">
   <a href="#about">About</a>
   <a href="#publications">Publications</a>
+  <a href="#reports">Reports</a>
   <a href="#software">Software</a>
   <a href="#talks">Talks</a>
   <a href="#cv">CV</a>
@@ -174,6 +175,20 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
   </ul>
   <!-- PUBS:END -->
   <p>The full list is on <a href="https://scholar.google.com/citations?user=xxl7o9AAAAAJ&hl=en">Google Scholar</a>.</p>
+</section>
+
+<section id="reports" class="panel">
+  <h2>Reports</h2>
+
+  <h3>2026</h3>
+  <ul class="talks">
+    <li><div><strong>DARWIN EU&reg; &ndash; Characterisation of aliskiren users</strong><span class="m">DARWIN EU&reg; study report for the European Medicines Agency &middot; Data scientist</span></div><div class="r"><span class="d">Jan</span><span class="lk"><a href="https://catalogues.ema.europa.eu/system/files/2026-01/DARWIN%20EU_Report_P4-C1-017_Characterisation_of_aliskiren_users_V2.0.pdf">Report</a></span></div></li>
+  </ul>
+
+  <h3>2021 &ndash; 2022</h3>
+  <ul class="talks">
+    <li><div><strong>Analysis and prediction of COVID-19 for EU-EFTA-UK and other countries</strong><span class="m">BIOCOM-SC, Universitat Polit&egrave;cnica de Catalunya, for the European Commission (DG CONNECT) &middot; Daily reports</span></div><div class="r"><span class="d">2021&ndash;22</span><span class="lk"><a href="https://biocomsc.upc.edu/en/covid-19/daily-report-index">Report index</a></span></div></li>
+  </ul>
 </section>
 
 <section id="software" class="panel">
@@ -268,7 +283,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
 </div>
 <script>
 (function(){
-  var ids=["about","publications","software","talks","cv"];
+  var ids=["about","publications","reports","software","talks","cv"];
   function show(){
     var id=(location.hash||"#about").slice(1);
     if(ids.indexOf(id)<0) id="about";
