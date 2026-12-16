@@ -1,0 +1,33 @@
+# One DOI per line. The website's publication list is built from these.
+# Optional settings after the DOI, separated by | :
+#     tag=Some text     small label next to the title (e.g. an award)
+#     joint=2           mark the first 2 authors as joint first authors
+# Lines starting with # are ignored. Order within a year = order in this file.
+# Only the first 6 authors are shown (then "et al."); your name is in bold when shown.
+
+# 2026
+10.1016/j.jinf.2026.106825
+10.1038/s41467-026-78469-x | joint=2
+10.1002/pds.70433
+10.21105/joss.09654
+10.1007/s10654-025-01352-4
+
+# 2025
+10.21105/joss.08178
+
+# 2024
+10.1136/heartjnl-2023-323483 | tag=Best Paper 2025 Finalist
+10.1002/acr.25331
+10.1016/S2213-2600(23)00414-9
+10.1038/s41467-024-49285-y
+10.1016/S2213-2600(24)00082-1
+10.1002/pds.70042
+
+# 2023
+10.1038/s41467-023-42726-0
+
+# Not listed here (no DOI found yet):
+#  - Lancet Regional Health - Europe 73:101959 (background incidence rates). It is kept
+#    by hand in index.html (2027 block). When its DOI appears, add it above and rebuild:
+#    the hand-written entry is replaced automatically.
+# Note: PMID 42556476 is the same paper as 10.1016/j.jinf.2026.106825 (already listed).

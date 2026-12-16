@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Núria Mercadé Besora</title>
+<meta name="description" content="DPhil student in Clinical Epidemiology and Medical Statistics at the University of Oxford. Real-world evidence, target trial emulation, vaccine safety in pregnancy, and open-source R tools for the OMOP Common Data Model.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8f9; --surface:#ffffff; --ink:#15262e; --muted:#5a6b73; --line:#d6e0e4;
+  --accent:#2f6f90; --accent-soft:#e3eef3; --award:#9a6a00; --award-bg:#fbf1d6;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1b21; --surface:#15262e; --ink:#e6eef1; --muted:#9fb3bc; --line:#274149;
+        --accent:#7cb8d6; --accent-soft:#1c3440; --award:#f0c560; --award-bg:#3a2f12;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:4rem;max-width:68rem;margin:0 auto;padding:3.5rem 1.5rem 4rem}
+aside{position:sticky;top:3rem;align-self:start}
+.avatar{width:8.5rem;height:8.5rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font:600 2.4rem var(--serif);overflow:hidden;margin-bottom:1.25rem}
+.avatar img{width:100%;height:100%;object-fit:cover}
+h1{font:600 2rem/1.15 var(--serif);margin:0 0 .4rem;letter-spacing:-.01em}
+.role{margin:0;color:var(--muted);font-size:.95rem}
+nav{margin:1.75rem 0;display:flex;flex-direction:column;gap:.15rem;border-left:2px solid var(--line)}
+nav a{color:var(--ink);text-decoration:none;padding:.2rem 0 .2rem .9rem;margin-left:-2px;border-left:2px solid transparent;font-size:.95rem}
+nav a:hover{border-left-color:var(--accent);color:var(--accent)}
+.links{list-style:none;margin:0;padding:0;font-size:.92rem;display:grid;gap:.3rem}
+main section{margin-bottom:3.25rem}
+h2{font:600 1.5rem/1.2 var(--serif);margin:0 0 1.1rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+h3{font:600 1.05rem/1.3 var(--sans);margin:1.8rem 0 .6rem;color:var(--accent)}
+p{margin:0 0 1rem;max-width:42rem}
+.lede{font:400 1.2rem/1.55 var(--serif);max-width:40rem}
+.item{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;margin-bottom:1.15rem}
+.item .when{color:var(--muted);font-size:.88rem;padding-top:.15rem}
+.item .what strong{font-weight:600}
+.item .what span{display:block;color:var(--muted);font-size:.93rem}
+ul.pubs,ul.sw{list-style:none;margin:0;padding:0}
+ul.pubs li{margin-bottom:1.1rem;padding-left:1rem;border-left:2px solid var(--line);max-width:46rem}
+ul.pubs li.new{border-left-color:var(--accent)}
+.pubs .t{font-weight:600;display:block}
+.pubs .a,.pubs .j{display:block;font-size:.92rem;color:var(--muted)}
+.me{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:.75rem;padding:.05rem .5rem;border-radius:99px;background:var(--accent-soft);color:var(--accent);margin-left:.4rem;vertical-align:.1em}
+.award{background:var(--award-bg);color:var(--award);padding:.9rem 1.1rem;border-radius:6px;margin-bottom:1.5rem;max-width:42rem}
+.award strong{display:block}
+ul.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:.8rem}
+ul.sw li{display:flex;gap:.9rem;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.7rem .9rem}
+ul.sw img{width:4rem;height:auto;flex:none}
+ul.sw a{font-weight:600;text-decoration:none}
+ul.sw span{display:block;font-size:.88rem;color:var(--muted);line-height:1.4;margin-top:.15rem}
+footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
+@media (max-width:52rem){
+  .wrap{grid-template-columns:1fr;gap:2rem;padding-top:2rem}
+  aside{position:static}
+  nav{flex-direction:row;flex-wrap:wrap;gap:.3rem 1rem;border-left:0}
+  nav a{border-left:0;padding:.1rem 0;margin:0}
+  .item{grid-template-columns:1fr;gap:.1rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+  <div class="avatar"><img src="photo.jpg" alt="Núria Mercadé Besora" width="136" height="136"></div>
+  <h1>Núria Mercadé Besora</h1>
+  <p class="role">DPhil student in Clinical Epidemiology and Medical Statistics<br>NDORMS, University of Oxford</p>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#publications">Publications</a>
+    <a href="#software">Software</a>
+    <a href="#talks">Talks</a>
+    <a href="#background">Background</a>
+  </nav>
+  <ul class="links">
+    <li><a href="mailto:nmercade147@gmail.com">nmercade147@gmail.com</a></li>
+    <li><a href="https://scholar.google.com/citations?user=xxl7o9AAAAAJ&hl=en">Google Scholar</a></li>
+    <li><a href="https://orcid.org/0009-0006-7948-3747">ORCID</a></li>
+    <li><a href="https://github.com/nmercadeb">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/n%C3%BAria-mercad%C3%A9-besora-0088a620b/">LinkedIn</a></li>
+    <li><a href="https://www.ndorms.ox.ac.uk/team/nuria-mercade-besora">NDORMS profile</a></li>
+  </ul>
+</aside>
+
+<main>
+<section id="about">
+  <h2>About</h2>
+  <p class="lede">I use European healthcare data to generate real-world evidence on the safety and effectiveness of vaccines in pregnancy.</p>
+  <p>I am a DPhil student in Clinical Epidemiology and Medical Statistics at the Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS), University of Oxford, and a research assistant in the Health Data Sciences group. My thesis, <em>Target Trial Emulation in Complex Scenarios</em>, uses healthcare data from several European countries, all mapped to the OMOP Common Data Model, to estimate the effects of vaccination during pregnancy.</p>
+  <p>I also develop open-source R packages for the OMOP Common Data Model as part of the OHDSI community and DARWIN EU, which supports evidence generation for the European Medicines Agency.</p>
+  <p>I am interested in how to make the best use of observational data to produce robust, reliable and timely medical evidence.</p>
+  <p>My DPhil is funded by the Clarendon Scholarship in partnership with the Lady Allen and Linares Rivas Scholarship.</p>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <div class="award"><strong>2026 Stanley A. Edlavitch Award, 2nd place</strong>International Society for Pharmacoepidemiology (ISPE) Annual Meeting, for the study on COVID-19 booster safety during pregnancy.</div>
+
+  <h3>2026</h3>
+  <ul class="pubs">
+    <li class="new"><span class="t">Target trial emulation of effectiveness of COVID-19 mRNA vaccination during pregnancy in four European countries</span>
+      <span class="a"><span class="me">Mercadé-Besora N</span>*, Raventós B*, Trinh NTH, Li H, Hayati S, Giuliodori A, Burkard T, Burn E, Català M, Prieto-Alhambra D, Morales DR, Nyberg F, et al. (*joint first authors)</span>
+      <span class="j">Nature Communications, 2026. <a href="https://doi.org/10.1038/s41467-026-78469-x">doi:10.1038/s41467-026-78469-x</a></span></li>
+    <li class="new"><span class="t">Background incidence rates of maternal adverse events and adverse events of special interest during pregnancy in four European countries: a multinational cohort study</span>
+      <span class="a"><span class="me">Mercadé-Besora N</span>, Saura-Lázaro A, Trinh NTH, Li H, Granés L, Giuliodori A, Hayati S, Raventós B, Corby G, et al.</span>
+      <span class="j">The Lancet Regional Health – Europe, 2026.</span></li>
+    <li><span class="t">CohortCharacteristics: an R package for population characterisation in observational studies using the OMOP common data model</span>
+      <span class="a">Du M, Prats-Uribe A, <span class="me">Mercadé-Besora N</span>, et al.</span>
+      <span class="j">European Journal of Epidemiology, 2026. <a href="https://doi.org/10.1007/s10654-025-01352-4">doi:10.1007/s10654-025-01352-4</a></span></li>
+  </ul>
+
+  <h3>2025</h3>
+  <ul class="pubs">
+    <li><span class="t">omock: an R package for mock data generation for the Observational Medical Outcomes Partnership Common Data Model</span>
+      <span class="a">Du M, <span class="me">Mercadé-Besora N</span>, Alcalde-Herraiz M, et al.</span>
+      <span class="j">Journal of Open Source Software 10(113):8178. <a href="https://doi.org/10.21105/joss.08178">doi:10.21105/joss.08178</a></span></li>
+  </ul>
+
+  <h3>2024</h3>
+  <ul class="pubs">
+    <li><span class="t">The role of COVID-19 vaccines in preventing post-COVID-19 thromboembolic and cardiovascular complications</span>
+      <span class="a"><span class="me">Mercadé-Besora N</span>, Li X, Kolde R, et al.</span>
+      <span class="j">Heart 110(9):635–643. <a href="https://doi.org/10.1136/heartjnl-2023-323483">doi:10.1136/heartjnl-2023-323483</a></span></li>
+    <li><span class="t">Incident use of hydroxychloroquine for the treatment of rheumatoid arthritis and systemic lupus erythematosus during the COVID-19 pandemic</span>
+      <span class="a"><span class="me">Mercadé-Besora N</span>, Guo Y, Du M, et al.</span>
+      <span class="j">Arthritis Care &amp; Research 76(8):1173–1178. <a href="https://doi.org/10.1002/acr.25331">doi:10.1002/acr.25331</a></span></li>
+    <li><span class="t">The effectiveness of COVID-19 vaccines to prevent long COVID symptoms: staggered cohort study of data from the UK, Spain, and Estonia</span>
+      <span class="a">Català M, <span class="me">Mercadé-Besora N</span>, Kolde R, et al.</span>
+      <span class="j">The Lancet Respiratory Medicine 12(3):225–236. <a href="https://doi.org/10.1016/S2213-2600(23)00414-9">doi:10.1016/S2213-2600(23)00414-9</a></span></li>
+    <li><span class="t">Effectiveness of COVID-19 vaccines against severe COVID-19 among patients with cancer in Catalonia, Spain</span>
+      <span class="a">Lazar Neto F, <span class="me">Mercadé-Besora N</span>, Raventós B, et al.</span>
+      <span class="j">Nature Communications 15(1). <a href="https://doi.org/10.1038/s41467-024-49285-y">doi:10.1038/s41467-024-49285-y</a></span></li>
+    <li><span class="t">Effectiveness of COVID-19 vaccines to prevent long COVID: data from Norway</span>
+      <span class="a">Trinh NT, Jödicke AM, Català M, et al. (incl. <span class="me">Mercadé-Besora N</span>)</span>
+      <span class="j">The Lancet Respiratory Medicine 12(5):e33–e34. <a href="https://doi.org/10.1016/S2213-2600(24)00082-1">doi:10.1016/S2213-2600(24)00082-1</a></span></li>
+    <li><span class="t">Standardised and reproducible phenotyping using distributed analytics and tools in the Data Analysis and Real World Interrogation Network (DARWIN EU)</span>
+      <span class="a">Dernie F, Corby G, Robinson A, et al. (incl. <span class="me">Mercadé-Besora N</span>)</span>
+      <span class="j">Pharmacoepidemiology and Drug Safety 33(11). <a href="https://doi.org/10.1002/pds.70042">doi:10.1002/pds.70042</a></span></li>
+  </ul>
+
+  <h3>2023</h3>
+  <ul class="pubs">
+    <li><span class="t">The burden of post-acute COVID-19 symptoms in a multinational network cohort analysis</span>
+      <span class="a">Kostka K, Roel E, Trinh NTH, et al. (incl. <span class="me">Mercadé-Besora N</span>)</span>
+      <span class="j">Nature Communications 14(1). <a href="https://doi.org/10.1038/s41467-023-42726-0">doi:10.1038/s41467-023-42726-0</a></span></li>
+  </ul>
+  <p>The full list is on <a href="https://scholar.google.com/citations?user=xxl7o9AAAAAJ&hl=en">Google Scholar</a>.</p>
+</section>
+
+<section id="software">
+  <h2>Software</h2>
+  <p>Open-source R packages for the OMOP Common Data Model, developed with the Oxford Health Data Sciences group, OHDSI and DARWIN EU. I maintain visOmopResults and MeasurementDiagnostics, develop CohortConstructor, and contribute to the others.</p>
+  <ul class="sw">
+    <li><img src="img/CohortConstructor.png" alt="CohortConstructor hex sticker" width="64" height="64" loading="lazy"><div><a href="https://ohdsi.github.io/CohortConstructor/">CohortConstructor</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Developer</span><span>Build and manipulate study cohorts.</span></div></li>
+    <li><img src="img/CohortCharacteristics.png" alt="CohortCharacteristics hex sticker" width="64" height="64" loading="lazy"><div><a href="https://darwin-eu.github.io/CohortCharacteristics/">CohortCharacteristics</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Contributor</span><span>Summarise and visualise patient characteristics.</span></div></li>
+    <li><img src="img/PatientProfiles.png" alt="PatientProfiles hex sticker" width="64" height="64" loading="lazy"><div><a href="https://darwin-eu.github.io/PatientProfiles/">PatientProfiles</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Contributor</span><span>Identify characteristics of patients.</span></div></li>
+    <li><img src="img/CodelistGenerator.png" alt="CodelistGenerator hex sticker" width="64" height="64" loading="lazy"><div><a href="https://darwin-eu.github.io/CodelistGenerator/">CodelistGenerator</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Contributor</span><span>Identify relevant clinical codes and evaluate their use.</span></div></li>
+    <li><img src="img/CohortSurvival.png" alt="CohortSurvival hex sticker" width="64" height="64" loading="lazy"><div><a href="https://darwin-eu.github.io/CohortSurvival/">CohortSurvival</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Contributor</span><span>Estimate survival from cohorts.</span></div></li>
+    <li><img src="img/visOmopResults.png" alt="visOmopResults hex sticker" width="64" height="64" loading="lazy"><div><a href="https://darwin-eu.github.io/visOmopResults/">visOmopResults</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Maintainer</span><span>Graphs and tables for OMOP results.</span></div></li>
+    <li><img src="img/MeasurementDiagnostics.png" alt="MeasurementDiagnostics hex sticker" width="64" height="64" loading="lazy"><div><a href="https://ohdsi.github.io/MeasurementDiagnostics/">MeasurementDiagnostics</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Maintainer</span><span>Diagnostics for code lists based on measurements.</span></div></li>
+    <li><img src="img/omock.png" alt="omock hex sticker" width="64" height="64" loading="lazy"><div><a href="https://ohdsi.github.io/omock/">omock</a><span class="tag" style="display:inline-block;margin:.15rem 0 0">Contributor</span><span>Mock OMOP CDM data generation.</span></div></li>
+  </ul>
+  <p style="margin-top:1rem">More on <a href="https://github.com/nmercadeb">GitHub</a>.</p>
+</section>
+
+<section id="talks">
+  <h2>Talks</h2>
+  <p>Selected oral presentations and contributions; posters omitted.</p>
+
+  <h3>2026</h3>
+  <div class="item"><div class="when">ISPE Annual Meeting, Milan</div><div class="what"><strong>Safety of COVID-19 booster vaccination during pregnancy: a target trial emulation study in Spain and the United Kingdom</strong><span>Oral presentation. Awarded 2nd place, Stanley A. Edlavitch Award.</span></div></div>
+  <div class="item"><div class="when">ISPE Annual Meeting, Milan</div><div class="what"><strong>Safety of first-dose COVID-19 vaccination during pregnancy: a target trial emulation study in Spain and the United Kingdom</strong><span>Oral presentation.</span></div></div>
+  <div class="item"><div class="when">ISPE Annual Meeting, Milan</div><div class="what"><strong>Symposium on negative control outcomes</strong><span>Invited contribution.</span></div></div>
+  <div class="item"><div class="when">OHDSI Global Symposium, US</div><div class="what"><strong>Using national variables in international network studies</strong><span>Talk in the panel on how national OHDSI nodes can contribute to the wider community, led by Edward Burn.</span></div></div>
+  <div class="item"><div class="when">OHDSI Global Symposium, US</div><div class="what"><strong>Tutorial workshop on LLMs and phenotyping</strong><span>Contributor.</span></div></div>
+  <div class="item"><div class="when">OHDSI UK webinar series, November</div><div class="what"><strong>Using the OMOP Perinatal Expansion tables for research</strong><span>Webinar.</span></div></div>
+
+  <h3>2025 and earlier</h3>
+  <div class="item"><div class="when">R Medicine 2025</div><div class="what"><strong>A framework for cohort building in R: the CohortConstructor package for data mapped to the OMOP Common Data Model</strong><span>Presented with Edward Burn.</span></div></div>
+  <div class="item"><div class="when">OHDSI Europe Symposium 2024</div><div class="what"><strong>Software demonstration: CohortConstructor, an R package to build and curate cohort tables</strong></div></div>
+  <div class="item"><div class="when">ISPE 2024</div><div class="what"><strong>Effectiveness of COVID-19 vaccines administered during pregnancy in Spain and Norway</strong></div></div>
+  <div class="item"><div class="when">ISPE 2023</div><div class="what"><strong>Effect of ChAdOx1 and BNT162b2 COVID-19 vaccines on thromboembolic and cardiovascular complications following SARS-CoV-2 infection</strong></div></div>
+  <div class="item"><div class="when">ISPE Mid-Year 2023</div><div class="what"><strong>Effectiveness of COVID-19 vaccines on the prevention of post-COVID cardiac and thromboembolic complications</strong></div></div>
+</section>
+
+<section id="background">
+  <h2>Background</h2>
+
+  <h3>Education</h3>
+  <div class="item"><div class="when">2024 – 2028</div><div class="what"><strong>DPhil, Clinical Epidemiology and Medical Statistics</strong><span>University of Oxford (NDORMS). Thesis: Target Trial Emulation in Complex Scenarios.</span></div></div>
+  <div class="item"><div class="when">2023 – 2024</div><div class="what"><strong>MSc, Bioinformatics and Biostatistics</strong><span>Universitat Oberta de Catalunya and Universitat de Barcelona. Thesis on COVID-19 vaccine effectiveness during pregnancy in Catalonia, with the highest distinction (9.7/10).</span></div></div>
+  <div class="item"><div class="when">2018 – 2024</div><div class="what"><strong>BSc, Engineering Physics</strong><span>Universitat Politècnica de Catalunya. Thesis at the University of Oxford on COVID-19 vaccines and post-COVID cardiac and thromboembolic complications, with the highest distinction (10/10).</span></div></div>
+
+  <h3>Experience</h3>
+  <div class="item"><div class="when">2024 – present</div><div class="what"><strong>Data scientist and R package developer</strong><span>Health Data Sciences group, NDORMS, University of Oxford. DARWIN EU studies supporting regulatory evidence generation for the European Medicines Agency.</span></div></div>
+  <div class="item"><div class="when">2023</div><div class="what"><strong>Data scientist</strong><span>IDIAPJGol, Barcelona (Real World Cancer Epidemiology group), and NDORMS, Oxford (internship).</span></div></div>
+  <div class="item"><div class="when">2021 – 2022</div><div class="what"><strong>Research assistant, UPC Computational Biology and Complex Systems group</strong><span>Modelled COVID-19 spread for daily reports to the Catalan Government and the European Commission (DG CONNECT).</span></div></div>
+  <div class="item"><div class="when">2021 – 2022</div><div class="what"><strong>In silico modelling technician</strong><span>Germans Trias i Pujol Research Institute. Machine learning for neurological tests in mouse models of stroke.</span></div></div>
+
+  <h3>Teaching and service</h3>
+  <div class="item"><div class="when">2023 – present</div><div class="what"><strong>Teaching assistant, Oxford Summer School on Real World Evidence</strong></div></div>
+  <div class="item"><div class="when">2025 – 2026</div><div class="what"><strong>Communications Lead, ISPE Student Council</strong></div></div>
+  <div class="item"><div class="when">2026</div><div class="what"><strong>Welfare Officer, Lady Margaret Hall Middle Common Room</strong></div></div>
+
+  <h3>Awards</h3>
+  <div class="item"><div class="when">2026</div><div class="what"><strong>Stanley A. Edlavitch Award, 2nd place</strong><span>ISPE Annual Meeting.</span></div></div>
+  <div class="item"><div class="when">2024</div><div class="what"><strong>Clarendon Scholarship</strong><span>With the Lady Allen and Linares Rivas Scholarship, University of Oxford.</span></div></div>
+  <div class="item"><div class="when">2022</div><div class="what"><strong>MOBINT-AGAUR Scholarship for International Mobility</strong><span>Generalitat de Catalunya.</span></div></div>
+
+  <h3>Skills and languages</h3>
+  <p>R, Python, MATLAB, LaTeX, JavaScript, Excel. Catalan and Spanish (native), English (IELTS 8/9).</p>
+</section>
+
+<footer>© 2026 Núria Mercadé Besora · Oxford, United Kingdom</footer>
+</main>
+</div>
+</body>
+</html>
